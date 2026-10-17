@@ -1,0 +1,5 @@
+cve,cvss,epss,kev,criticality,internet_exposed
+CVE-2025-1001,9.8,0.91,true,critical,true
+CVE-2025-1002,6.5,0.12,false,medium,false
+CVE-2025-1003,8.1,0.73,true,high,true
+CVE-2025-1004,4.3,0.03,false,low,false
